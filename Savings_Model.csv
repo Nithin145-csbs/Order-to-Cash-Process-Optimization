@@ -1,0 +1,10 @@
+Activity,AS_IS_minutes,TO_BE_minutes,Minutes_saved
+Order capture and validation,15,3,12
+Credit assessment,20,5,15
+Inventory check and reservation,20,5,15
+Pick pack and dispatch,25,25,0
+Invoice generation,20,3,17
+Payment monitoring and reminders,10,5,5
+Payment reconciliation,15,3,12
+Receipt posting and closure,15,5,10
+Total,140,54,86
